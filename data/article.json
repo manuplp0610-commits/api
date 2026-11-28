@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "name": "Funko Pop! Games: Street Fighter - Akuma",
+    "name": "unko Pop! Games: Street Fighter - Akuma",
     "description": "Retrouvez Akuma, le redoutable combattant de Street Fighter, dans cette figurine Funko Pop! Un incontournable pour les fans de jeux de combat et les collectionneurs.",
     "price": 14.99,
     "category": "Figurines",
@@ -348,7 +348,7 @@
     "category": "Jeux vidéo",
     "brand": "Yu-Gi-Oh!",
     "releaseDate": null,
-    "image": null,
+    "image": "/images/Yu-Gi-Oh-TAG-FORCE-GX_4012927087404.jpg",
     "preorder": false
   },
   {
