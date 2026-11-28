@@ -6,9 +6,9 @@
     "price": 14.99,
     "category": "Figurines",
     "brand": "Street Fighter",
-    "releaseDate": null,
     "image": "/images/Funko-Pop-Games-Street-Fighter-Akuma_889698935371.jpg",
-    "preorder": false
+    "preorder": false,
+    "condition": true
   },
   {
     "id": 2,
@@ -17,9 +17,9 @@
     "price": 14.99,
     "category": "Figurines",
     "brand": "Disney",
-    "releaseDate": null,
     "image": "/images/Funko-Pop-Buddy-Disney-Finding-Nemo-Marlon-with-Nemo_889698932486.jpg",
-    "preorder": false
+    "preorder": false,
+    "condition": true
   },
   {
     "id": 3,
@@ -28,9 +28,9 @@
     "price": 38.99,
     "category": "Accessoires",
     "brand": "Pokémon",
-    "releaseDate": null,
     "image": "/images/Ultra-Pro-Pokemon-JCC-Tapis-de-jeu-metallise-Elite-Series-Mentali_074427169473.jpg",
-    "preorder": false
+    "preorder": false,
+    "condition": true
   },
   {
     "id": 4,
@@ -39,9 +39,9 @@
     "price": 48.69,
     "category": "Accessoires",
     "brand": "Pokémon",
-    "releaseDate": null,
     "image": "/images/Ultra-Pro-Pokemon-JCC-Boite-de-deck-Wrap-Tower-Mentali_074427169411.jpg",
-    "preorder": false
+    "preorder": false,
+    "condition": true
   },
   {
     "id": 5,
@@ -50,9 +50,9 @@
     "price": 14.99,
     "category": "Figurines",
     "brand": "League of Legends",
-    "releaseDate": null,
     "image": "/images/Funko-Pop-Games-League-of-Legends-K-DA-Akali_889698914727.jpg",
-    "preorder": false
+    "preorder": false,
+    "condition": true
   },
   {
     "id": 6,
@@ -61,9 +61,9 @@
     "price": 58.49,
     "category": "Accessoires",
     "brand": "Pokémon",
-    "releaseDate": null,
     "image": "/images/Ultra-Pro-Pokemon-JCC-Classeur-PRO-BINDER-Elite-Series-haut-de-gamme-a_074427169459.jpg",
-    "preorder": false
+    "preorder": false,
+    "condition": true
   },
   {
     "id": 7,
@@ -72,9 +72,9 @@
     "price": 38.99,
     "category": "Accessoires",
     "brand": "Pokémon",
-    "releaseDate": null,
     "image": "/images/Ultra-Pro-Pokemon-JCC-Tapis-de-jeu-metallise-Elite-Series-Noctali_074427169527.jpg",
-    "preorder": false
+    "preorder": false,
+    "condition": true
   },
   {
     "id": 8,
@@ -83,9 +83,9 @@
     "price": 5.79,
     "category": "Accessoires",
     "brand": "Ultra Pro",
-    "releaseDate": null,
     "image": "/images/Ultra-Pro-Pochettes-de-protection-refermables-pour-cartes-gradees-100-_074427813079.jpg",
-    "preorder": false
+    "preorder": false,
+    "condition": true
   },
   {
     "id": 9,
@@ -94,9 +94,9 @@
     "price": 14.99,
     "category": "Figurines",
     "brand": "Disney",
-    "releaseDate": null,
     "image": "/images/Funko-Pop-Disney-Winnie-The-Pooh-Tigger-with-Balloon_889698886574.jpg",
-    "preorder": false
+    "preorder": false,
+    "condition": true
   },
   {
     "id": 10,
@@ -105,9 +105,9 @@
     "price": 58.49,
     "category": "Accessoires",
     "brand": "Pokémon",
-    "releaseDate": null,
     "image": "/images/Ultra-Pro-Pokemon-JCC-Classeur-PRO-BINDER-Elite-Series-haut-de-gamme-a_074427169503.jpg",
-    "preorder": false
+    "preorder": false,
+    "condition": true
   },
   {
     "id": 11,
@@ -116,9 +116,9 @@
     "price": 48.69,
     "category": "Accessoires",
     "brand": "Pokémon",
-    "releaseDate": null,
     "image": "/images/Ultra-Pro-Pokemon-JCC-Boite-de-deck-Wrap-Tower-Noctali_074427169428.jpg",
-    "preorder": false
+    "preorder": false,
+    "condition": true
   },
   {
     "id": 12,
@@ -127,9 +127,9 @@
     "price": 3.89,
     "category": "Accessoires",
     "brand": "Ultra Pro",
-    "releaseDate": null,
     "image": "/images/Ultra-Pro-Toploaders-pour-cartes-transparents-standard-76-x-102mm-paqu_074427812225.jpg",
-    "preorder": false
+    "preorder": false,
+    "condition": true
   },
   {
     "id": 13,
@@ -138,9 +138,9 @@
     "price": 22.69,
     "category": "Accessoires",
     "brand": "Pokémon",
-    "releaseDate": null,
     "image": "/images/Ultra-Pro-Pokemon-JCC-Gallery-Series-Portfolio-Pro-9-Pochettes-A4-avec_074427163808.jpg",
-    "preorder": false
+    "preorder": false,
+    "condition": true
   },
   {
     "id": 14,
@@ -149,9 +149,9 @@
     "price": 47.39,
     "category": "Jeux vidéo",
     "brand": "Moonlighter",
-    "releaseDate": null,
     "image": "/images/Moonlighter-2-The-Endless-Vault_5061078711941.jpg",
-    "preorder": false
+    "preorder": false,
+    "condition": true
   },
   {
     "id": 15,
@@ -160,9 +160,9 @@
     "price": 14.99,
     "category": "Figurines",
     "brand": "Dragon Ball",
-    "releaseDate": "2026-11-27",
     "image": "/images/Funko-Pop-Animation-Dragon-Ball-Z-Son-Goku-Frieza-Saga_889698933261.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 16,
@@ -171,9 +171,9 @@
     "price": 14.99,
     "category": "Figurines",
     "brand": "Dragon Ball",
-    "releaseDate": null,
     "image": "/images/Funko-Pop-Animation-Dragon-Ball-Super-Super-Saiyan-God-Goku_889698947466.jpg",
-    "preorder": false
+    "preorder": false,
+    "condition": true
   },
   {
     "id": 17,
@@ -182,9 +182,9 @@
     "price": 45.39,
     "category": "Gaming",
     "brand": "Turbo Challenge",
-    "releaseDate": null,
     "image": "/images/Turbo-Challenge-Elite-Drone-Screen-RC-avec-Valisette-de-Transport-2-4G_3301044003291.jpg",
-    "preorder": false
+    "preorder": false,
+    "condition": true
   },
   {
     "id": 18,
@@ -193,9 +193,9 @@
     "price": 14.99,
     "category": "Figurines",
     "brand": "Disney",
-    "releaseDate": null,
     "image": "/images/Funko-Pop-Sayings-Disney-Finding-Nemo-Dory_889698932509.jpg",
-    "preorder": false
+    "preorder": false,
+    "condition": true
   },
   {
     "id": 19,
@@ -204,9 +204,9 @@
     "price": 14.99,
     "category": "Figurines",
     "brand": "Dragon Ball",
-    "releaseDate": "2026-11-27",
     "image": "/images/Funko-Pop-Animation-Dragon-Ball-Z-Frieza-Frieza-Saga_889698933247.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 20,
@@ -215,9 +215,9 @@
     "price": 14.99,
     "category": "Figurines",
     "brand": "Bleach",
-    "releaseDate": "2026-11-27",
     "image": "/images/Funko-Pop-Animation-Bleach-Thousand-Year-Blood-War-Yhwach_889698803564.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 21,
@@ -226,9 +226,9 @@
     "price": 30.99,
     "category": "Gaming",
     "brand": "Turbo Challenge",
-    "releaseDate": null,
     "image": "/images/Turbo-Challenge-Elite-Drone-Essential-RC-avec-Valisette-de-Transport-2_3301044003505.jpg",
-    "preorder": false
+    "preorder": false,
+    "condition": true
   },
   {
     "id": 22,
@@ -237,9 +237,9 @@
     "price": 14.99,
     "category": "Figurines",
     "brand": "Dragon Ball",
-    "releaseDate": "2026-11-27",
     "image": "/images/Funko-Pop-Animation-Dragon-Ball-Z-Son-Gohan-Frieza-Saga_889698933254.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 23,
@@ -248,9 +248,9 @@
     "price": 14.99,
     "category": "Figurines",
     "brand": "Dragon Ball",
-    "releaseDate": "2026-11-27",
     "image": "/images/Funko-Pop-Animation-Dragon-Ball-Z-Vegeta-Frieza-Saga_889698933285.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 24,
@@ -259,9 +259,9 @@
     "price": 14.99,
     "category": "Figurines",
     "brand": "Bleach",
-    "releaseDate": "2026-11-27",
     "image": "/images/Funko-Pop-Animation-Bleach-Thousand-Year-Blood-War-Shigekuni-Genryusai_889698803571.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 25,
@@ -270,9 +270,9 @@
     "price": 14.99,
     "category": "Figurines",
     "brand": "Bleach",
-    "releaseDate": "2026-11-27",
     "image": "/images/Funko-Pop-Animation-Bleach-Thousand-Year-Blood-War-Ichigo-Kurosaki_889698803540.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 26,
@@ -281,9 +281,9 @@
     "price": 15.49,
     "category": "Figurines",
     "brand": "Mortal Kombat",
-    "releaseDate": "2026-12-31",
     "image": "/images/Minix-Movies-Mortal-Kombat-Sub-Zero-Statue-12cm_8436605126081.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 27,
@@ -292,9 +292,9 @@
     "price": 14.99,
     "category": "Figurines",
     "brand": "Solo Leveling",
-    "releaseDate": "2026-12-05",
     "image": "/images/Funko-Pop-Animation-Solo-Leveling-Igris_889698868419.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 28,
@@ -303,9 +303,9 @@
     "price": 56.19,
     "category": "Jeux vidéo",
     "brand": "Yu-Gi-Oh!",
-    "releaseDate": null,
     "image": "/images/Yu-Gi-Oh-TAG-FORCE-GX_4012927087404.jpg",
-    "preorder": false
+    "preorder": false,
+    "condition": true
   },
   {
     "id": 29,
@@ -314,9 +314,9 @@
     "price": 14.99,
     "category": "Figurines",
     "brand": "Bleach",
-    "releaseDate": "2026-11-27",
     "image": "/images/Funko-Pop-Animation-Bleach-Thousand-Year-Blood-War-Renji-Abarai_889698803588.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 30,
@@ -325,9 +325,9 @@
     "price": 15.49,
     "category": "Figurines",
     "brand": "Mortal Kombat",
-    "releaseDate": "2026-12-31",
     "image": "/images/Minix-Movies-Mortal-Kombat-Scorpion-Statue-12cm_8436605126098.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 31,
@@ -336,9 +336,9 @@
     "price": 14.99,
     "category": "Figurines",
     "brand": "Solo Leveling",
-    "releaseDate": "2026-12-05",
     "image": "/images/Funko-Pop-Animation-Solo-Leveling-Sung-Jinwoo_889698868433.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 32,
@@ -347,9 +347,9 @@
     "price": 56.19,
     "category": "Jeux vidéo",
     "brand": "Yu-Gi-Oh!",
-    "releaseDate": null,
     "image": "/images/Yu-Gi-Oh-TAG-FORCE-GX_4012927087404.jpg",
-    "preorder": false
+    "preorder": false,
+    "condition": true
   },
   {
     "id": 33,
@@ -358,9 +358,9 @@
     "price": 59.49,
     "category": "Jeux vidéo",
     "brand": "Dragon Quest",
-    "releaseDate": "2026-12-03",
     "image": "/images/DRAGON-QUEST-MONSTERS-Le-royaume-de-Boisfletri-Game-key-Card_5021290103498.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 34,
@@ -369,9 +369,9 @@
     "price": 15.49,
     "category": "Figurines",
     "brand": "Tupac",
-    "releaseDate": "2026-12-31",
     "image": "/images/Minix-Music-Tupac-Tupac-Above-the-Rim-1994-Statue-12cm_8436605128689.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 35,
@@ -380,9 +380,9 @@
     "price": 14.99,
     "category": "Figurines",
     "brand": "League of Legends",
-    "releaseDate": "2026-11-27",
     "image": "/images/Funko-Pop-Games-League-of-Legends-K-DA-Kai-Sa_889698914741.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 36,
@@ -391,9 +391,9 @@
     "price": 79.29,
     "category": "Accessoires",
     "brand": "Logitech",
-    "releaseDate": "2027-02-16",
     "image": "/images/Logitech-Casque-de-jeu-sans-fil-Lightspeed-G325-noir-pour-PS5-PC-Ninte_5099206129856.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 37,
@@ -402,9 +402,9 @@
     "price": 14.99,
     "category": "Figurines",
     "brand": "My Hero Academia",
-    "releaseDate": "2026-12-05",
     "image": "/images/Funko-Pop-Animation-My-Hero-Academia-Izuku-Midoriya_889698938891.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 38,
@@ -413,9 +413,9 @@
     "price": 79.39,
     "category": "Jeux vidéo",
     "brand": "Final Fantasy",
-    "releaseDate": "2027-04-08",
     "image": "/images/FINAL-FANTASY-VII-REVELATION-carte-promotionnelle-exclusive-Magic-The-_5021290103894.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 39,
@@ -424,9 +424,9 @@
     "price": 79.89,
     "category": "Jeux vidéo",
     "brand": "Wo Long",
-    "releaseDate": "2027-03-04",
     "image": "/images/Wo-Long-2-Wings-of-Ember_5060327538865.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 40,
@@ -435,9 +435,9 @@
     "price": 14.99,
     "category": "Figurines",
     "brand": "Ice Age",
-    "releaseDate": null,
     "image": "/images/Funko-Pop-Movies-Ice-Age-Sid_889698947947.jpg",
-    "preorder": false
+    "preorder": false,
+    "condition": true
   },
   {
     "id": 41,
@@ -446,9 +446,9 @@
     "price": 14.99,
     "category": "Figurines",
     "brand": "Disney",
-    "releaseDate": "2026-11-27",
     "image": "/images/Funko-Pop-Disney-The-Hunchback-of-Notre-Dame-Quasimodo-with-Bird_889698903486.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 42,
@@ -457,9 +457,9 @@
     "price": 41.39,
     "category": "Jeux vidéo",
     "brand": "Rayman",
-    "releaseDate": "2026-12-03",
     "image": "/images/Rayman-Legends-Retold-Game-key-Card_3307216313199.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 43,
@@ -468,9 +468,9 @@
     "price": 14.99,
     "category": "Figurines",
     "brand": "Harry Potter",
-    "releaseDate": "2026-11-27",
     "image": "/images/Funko-Pop-Harry-Potter-Lucius-Malfoy_889698934039.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 44,
@@ -479,9 +479,9 @@
     "price": 14.99,
     "category": "Figurines",
     "brand": "Ice Age",
-    "releaseDate": null,
     "image": "/images/Funko-Pop-Movies-Ice-Age-Diego_889698947923.jpg",
-    "preorder": false
+    "preorder": false,
+    "condition": true
   },
   {
     "id": 45,
@@ -490,9 +490,9 @@
     "price": 109.19,
     "category": "Jeux vidéo",
     "brand": "Final Fantasy",
-    "releaseDate": "2027-04-08",
     "image": "/images/FINAL-FANTASY-VII-REVELATION-Deluxe-Edition_5021290103979.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 46,
@@ -501,9 +501,9 @@
     "price": 14.99,
     "category": "Figurines",
     "brand": "Demon Slayer",
-    "releaseDate": "2026-12-31",
     "image": "/images/Funko-Pop-Animation-Demon-Slayer-Kimetsu-no-Yaiba-Giyu-Tomioka_889698938914.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 47,
@@ -512,9 +512,9 @@
     "price": 14.99,
     "category": "Figurines",
     "brand": "Fairy Tail",
-    "releaseDate": "2026-11-27",
     "image": "/images/Funko-Pop-Animation-Fairy-Tail-100-Years-Quest-Gray-Fullbuster_889698906395.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 48,
@@ -523,9 +523,9 @@
     "price": 69.39,
     "category": "Jeux vidéo",
     "brand": "Xenoblade Chronicles",
-    "releaseDate": "2027-01-15",
     "image": "/images/Xenoblade-Chronicles-3-Nintendo-Switch-2-Edition_045496315016.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 49,
@@ -534,9 +534,9 @@
     "price": 14.99,
     "category": "Figurines",
     "brand": "Pokémon",
-    "releaseDate": "2026-11-27",
     "image": "/images/Funko-Pop-Games-Pokemon-Carmadura_889698958455.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 50,
@@ -545,9 +545,9 @@
     "price": 69.39,
     "category": "Jeux vidéo",
     "brand": "Metroid",
-    "releaseDate": "2027-01-28",
     "image": "/images/Metroid-Ravenous_045496315597.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 51,
@@ -556,9 +556,9 @@
     "price": 65.19,
     "category": "Jeux vidéo",
     "brand": "Tomb Raider",
-    "releaseDate": "2027-02-10",
     "image": "/images/Tomb-Raider-Legacy-of-Atlantis-Deluxe-Edition_4020628534332.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 52,
@@ -567,9 +567,9 @@
     "price": 76.49,
     "category": "Cartes",
     "brand": "Yu-Gi-Oh!",
-    "releaseDate": null,
     "image": "/images/Yu-Gi-Oh-JCC-Display-de-Pack-de-Booster-Le-Labyrinthe-des-Machines-24-_4012927175521.jpg",
-    "preorder": false
+    "preorder": false,
+    "condition": true
   },
   {
     "id": 53,
@@ -578,9 +578,9 @@
     "price": 71.49,
     "category": "Jeux vidéo",
     "brand": "Fable",
-    "releaseDate": "2027-02-23",
     "image": "/images/Fable_196388866977.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 54,
@@ -589,9 +589,9 @@
     "price": 69.79,
     "category": "Jeux vidéo",
     "brand": "Attack on Titan",
-    "releaseDate": "2026-12-10",
     "image": "/images/Attack-on-Titan-3-A-O-T-3_5060327538384.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 55,
@@ -600,9 +600,9 @@
     "price": 14.99,
     "category": "Figurines",
     "brand": "Jujutsu Kaisen",
-    "releaseDate": "2026-11-27",
     "image": "/images/Funko-Pop-Animation-Jujutsu-Kaisen-Jogo_889698867733.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 56,
@@ -611,9 +611,9 @@
     "price": 4.89,
     "category": "Accessoires",
     "brand": "Super Mario",
-    "releaseDate": null,
     "image": "/images/Super-Mario-Porte-cles-tournant-Mario_5063457045012.jpg",
-    "preorder": false
+    "preorder": false,
+    "condition": true
   },
   {
     "id": 57,
@@ -622,9 +622,9 @@
     "price": 23.89,
     "category": "Accessoires",
     "brand": "Pokémon",
-    "releaseDate": "2026-12-31",
     "image": "/images/Pokemon-Lampe-Poke-Ball_3760158119869.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 58,
@@ -633,9 +633,9 @@
     "price": 14.99,
     "category": "Figurines",
     "brand": "Fallout",
-    "releaseDate": "2026-11-27",
     "image": "/images/Funko-Pop-TV-Fallout-Maximus_889698867986.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 59,
@@ -644,9 +644,9 @@
     "price": 71.49,
     "category": "Jeux vidéo",
     "brand": "Forza",
-    "releaseDate": "2027-01-26",
     "image": "/images/Forza-Horizon-6_196388938698.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 60,
@@ -655,9 +655,9 @@
     "price": 4.89,
     "category": "Accessoires",
     "brand": "Dragon Ball",
-    "releaseDate": "2027-03-18",
     "image": "/images/Dragon-Ball-Z-Porte-cles-tournant-Kame_5063457069858.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 61,
@@ -666,9 +666,9 @@
     "price": 500.69,
     "category": "Consoles & arcade",
     "brand": "Mortal Kombat",
-    "releaseDate": null,
     "image": "/images/Arcade1Up-Borne-d-arcade-Mortal-Kombat-Classic-SE-Slim-Edition_1210001602656.jpg",
-    "preorder": false
+    "preorder": false,
+    "condition": true
   },
   {
     "id": 62,
@@ -677,9 +677,9 @@
     "price": 37.49,
     "category": "Jeux vidéo",
     "brand": "Dungeon Drafters",
-    "releaseDate": "2027-12-31",
     "image": "/images/Dungeon-Drafters_3760374320124.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 63,
@@ -688,9 +688,9 @@
     "price": 44.79,
     "category": "Accessoires",
     "brand": "Les Tortues Ninja",
-    "releaseDate": "2027-03-30",
     "image": "/images/DragonShock-Manette-sans-fil-Bluetooth-PopTop-TMNT-Cowabunga-Donatello_5061111810396.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 64,
@@ -699,9 +699,9 @@
     "price": 18.39,
     "category": "Figurines",
     "brand": "Disney",
-    "releaseDate": null,
     "image": "/images/1Up-Licences-Lilo-et-Stitch-Peluche-Tirelire-Stitch-et-Souillon-20cm_8435631366522.jpg",
-    "preorder": false
+    "preorder": false,
+    "condition": true
   },
   {
     "id": 65,
@@ -710,9 +710,9 @@
     "price": 94.89,
     "category": "Gaming",
     "brand": "X-Men",
-    "releaseDate": null,
     "image": "/images/Arcade1Up-Tabouret-X-Men_1210001602564.jpg",
-    "preorder": false
+    "preorder": false,
+    "condition": true
   },
   {
     "id": 66,
@@ -721,9 +721,9 @@
     "price": 37.49,
     "category": "Jeux vidéo",
     "brand": "Banners of Ruin",
-    "releaseDate": "2027-12-31",
     "image": "/images/Banners-of-Ruin_3760328371783.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 67,
@@ -732,9 +732,9 @@
     "price": 44.79,
     "category": "Accessoires",
     "brand": "Les Tortues Ninja",
-    "releaseDate": "2027-03-30",
     "image": "/images/DragonShock-Manette-sans-fil-Bluetooth-PopTop-TMNT-Cowabunga-Raphael-p_5061111810426.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 68,
@@ -743,9 +743,9 @@
     "price": 15.59,
     "category": "Puzzles",
     "brand": "World of Warcraft",
-    "releaseDate": null,
     "image": "/images/Good-Loot-Puzzle-Blizzard-Puzzle-World-of-Warcraft-Dragonflight-Alexst_5908305242949.jpg",
-    "preorder": false
+    "preorder": false,
+    "condition": true
   },
   {
     "id": 69,
@@ -754,9 +754,9 @@
     "price": 44.79,
     "category": "Accessoires",
     "brand": "Les Tortues Ninja",
-    "releaseDate": "2027-03-30",
     "image": "/images/DragonShock-Manette-sans-fil-Bluetooth-PopTop-TMNT-Cowabunga-Leonardo-_5061111810402.jpg",
-    "preorder": true
+    "preorder": true,
+    "condition": true
   },
   {
     "id": 70,
@@ -765,8 +765,8 @@
     "price": 86.49,
     "category": "Jeux vidéo",
     "brand": "Marvel",
-    "releaseDate": null,
     "image": "/images/Marvel-s-Wolverine_711719073192.jpg",
-    "preorder": false
+    "preorder": false,
+    "condition": true
   }
 ]
