@@ -68,7 +68,8 @@ app.get("/api/businessInfo", (req, res) => {
 
   res.json(businessInfo);
 });
-
+// images
+app.use("/images", express.static("uploads/images"));
 // Démarrer le serveur
 app.listen(PORT, () => {
   console.log(`Serveur lancé sur http://localhost:${PORT}`);
